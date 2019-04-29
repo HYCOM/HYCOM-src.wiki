@@ -1,4 +1,4 @@
-## OpenMp in HYCOM
+## OpenMP in HYCOM
 
 The OpenMP directives allow HYCOM to run on multiple processors of
 shared memory machines.  They can also be used in conjuction with
