@@ -29,7 +29,7 @@ h) **btrmas**=true makes HYCOM exactly mass conserving, but this makes the model
 costly to run.  Normally (**btrmas**=false) it is approximately mass conserving.  When
 mass conserving, **epmass**=true will exactly conserve salt although there is salt
 exchange with sea ice to account for.  The archive field **thknss** is always dp', where
-sum(dp') = bathymetry, but now new archives contain oneta where dp = dp' * **oneta** so
+sum(dp') = bathymetry, but now new archives contain oneta where dp = dp' * oneta so
 that dp can be calculated if needed.  **HYCOM now always uses dp (not dp') for**
 **layer-based region-wide sums and time means**.  To confuse matters, dp in the
 HYCOM source code is actualy dp' (and so should have been called dpp).
