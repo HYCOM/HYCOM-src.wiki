@@ -1,11 +1,16 @@
 # Welcome to the HYCOM-src wiki!
 
-The Hybrid Coordinate Ocean Model (HYCOM) source code is now available through the GitHub platform. To have access to the latest version:   
-`git clone --recursive https://github.com/HYCOM/HYCOM-src.git src_2.3.00_relo_mpi`   
+The Hybrid Coordinate Ocean Model (HYCOM) source code is now available through the GitHub platform. To have access to the latest version (currently 2.3.00):   
+`git clone --recursive https://github.com/HYCOM/HYCOM-src.git src_2.3.00_mpi`   
+
+See the [What's new in 2.3.00](https://github.com/HYCOM/HYCOM-src/wiki/What's-new-in-2.3.00) wiki page for the most significant changes to the code since 2.2.98.  
+
+***
+## Naming Convention
 
 HYCOM can be hardwired at compile time for a particular region, but it is now
 more usual to configure it to allocate memory at run time, i.e. as a _**relo**_ executable.
-In fact, all the config examples are for _**relo**_ setups.  When the RELO macro is set,
+In fact, all the _config/_ examples are for _**relo**_ setups.  When the RELO macro is set,
 arrays are allocated at run time and the defaults for the small number of user
 changeable parameters in _mod_dimensions.F90_ are usually appropriate.  The most
 commonly edited parameter in _mod_dimensions.F90_ is mxthrd which might need changing
