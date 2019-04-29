@@ -3,7 +3,7 @@
 The Hybrid Coordinate Ocean Model (HYCOM) source code is now available through the GitHub platform. To have access to the latest version (currently 2.3.00):   
 `git clone --recursive https://github.com/HYCOM/HYCOM-src.git src_2.3.00_mpi`   
 
-See the [What's new in 2.3.00](https://github.com/HYCOM/HYCOM-src/wiki/What's-new-in-2.3.00) wiki page for the most significant changes to the code since 2.2.98.  
+See the [What's New in 2.3.00](https://github.com/HYCOM/HYCOM-src/wiki/What's-New-in-2.3.00) wiki page for the most significant changes to the code since 2.2.98.  
 
 ***
 ## Naming Convention
