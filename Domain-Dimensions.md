@@ -14,17 +14,19 @@ If the RELO macro is not set, arrays are allocated at compile time and
 _dimensions.h_ will need customizing for a new region or a different number
 of layers or a different TYPE.  The user-tunable parameters are:   
 
-&nbsp;&nbsp;   itdm   = total grid dimension in i direction   
-&nbsp;&nbsp;   jtdm   = total grid dimension in j direction   
-&nbsp;&nbsp;   kdm    =       grid dimension in k direction   
-&nbsp;&nbsp;   iqr    = maximum number of tiles in i direction   
-&nbsp;&nbsp;   jqr    = maximum number of tiles in j direction   
-&nbsp;&nbsp;   idm    = maximum single tile grid dimension in i direction   
-&nbsp;&nbsp;   jdm    = maximum single tile grid dimension in j direction   
-&nbsp;&nbsp;   mxthrd = maximum number of OpenMP threads   
-&nbsp;&nbsp;   kkwall = grid dimension in k direction for wall relax arrays   
-&nbsp;&nbsp;   kknest = grid dimension in k direction for nest relax arrays   
-&nbsp;&nbsp;   kkmy25 = grid dimension in k direction for M-Y 2.5 arrays   
+     itdm   = total grid dimension in i direction   
+     jtdm   = total grid dimension in j direction   
+     kdm    =       grid dimension in k direction   
+     iqr    = maximum number of tiles in i direction   
+     jqr    = maximum number of tiles in j direction   
+     idm    = maximum single tile grid dimension in I direction   
+     jdm    = maximum single tile grid dimension in j direction   
+     mxthrd = maximum number of OpenMP threads   
+     kkwall = grid dimension in k direction for wall relax arrays   
+     kknest = grid dimension in k direction for nest relax arrays   
+     kkmy25 = grid dimension in k direction for M-Y 2.5 arrays
+
+ 
 
 If memory is plentifull, then kkwall,kknest,kkmy25 can all be set to
 kdm.  However, if memory is in short supply then kwall and/or kknest
