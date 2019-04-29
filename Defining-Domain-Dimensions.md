@@ -1,10 +1,9 @@
-## Arrays Allocations
 
 If the RELO macro is set, arrays are allocated at run time and the defaults
-for the small number of user changeable parameters in mod_dimensions.F90 are
-usually appropriate.  The most commonly edited parameter in mod_dimensions.F90
+for the small number of user changeable parameters in _mod_dimensions.F90_ are
+usually appropriate.  The most commonly edited parameter in _mod_dimensions.F90_
 is mxthrd which might need changing when parallelizing with OpenMP (TYPE=omp
-or TYPE=ompi), see README.OpenMP.
+or TYPE=ompi), see the [OpenMP](https://github.com/HYCOM/HYCOM-src/wiki/OpenMP) wiki page for more details.
 
 
 ***
@@ -42,13 +41,13 @@ dimensions.h.
 
 A separate source code directory and executable is always required for
 each parallelization strategy, or TYPE, chosen (TYPE=one, or omp, or ompi,
-or mpi, or shmem).  The TYPE also effects how dimensions.h is configured.
-There are examples of dimensions.h for each TYPE in ALT_CODE.
+or mpi, or shmem).  The TYPE also effects how _dimensions.h_ is configured.
+There are examples of _dimensions.h_ for each TYPE in ALT_CODE.
 
 When running on a shared memory machine (TYPE=one or omp) set:
 iqr=jqr=1, idm=itdm, and jdm=jtdm.  Note that the same OpenMP executable
 (TYPE=omp) can be used for a range of processor counts, provided mxthrd
-is chosen appropriately, see README.OpenMP.
+is chosen appropriately, see the [OpenMP](https://github.com/HYCOM/HYCOM-src/wiki/OpenMP) wiki page.
 
 When running on a distributed memory machine (TYPE=mpi or ompi or shmem)
 set: iqr and jqr to the maximum number of processors used in each
@@ -56,4 +55,4 @@ dimension, and idm and jdm to the maximum (worse case) dimensions for
 any single tile on any targeted number of processors.  Note that the
 same executable can be used for a range of processor counts, provided
 iqr,jqr,idm,jdm are all large enough for each case.  The mxthrd parameter
-is only important when using OpenMP, see README.OpenMP.
+is only important when using OpenMP, see the [OpenMP](https://github.com/HYCOM/HYCOM-src/wiki/OpenMP) wiki page.
