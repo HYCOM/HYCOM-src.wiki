@@ -35,4 +35,4 @@ RELO_GLB "region" directory and then softlink from the actual region directories
 The actual region source code directores can skip the "-XtsigY" part of the name if
 this never changes for that domain.
 
-Then edit and run Make.csh for your setup, see [Compilation](https://github.com/HYCOM/HYCOM-src/wiki/Compilation-(Make)) (Make) wiki page for more details.
+Then edit and run Make.csh for your setup, see [Compilation (Make)](https://github.com/HYCOM/HYCOM-src/wiki/Compilation-(Make)) wiki page for more details.
