@@ -5,7 +5,7 @@ what machine architecture to target and TYPE is the parallelization
 strategy and precision (one, omp, mpi, ompi).
 
 The make process is automated by the script Make.csh, which should be used instead
-of directly invoking the make command. **It keys on the source code directory name which should end with \_${TYPE}, where ${TYPE} is the parallelization type (one, omp,mpi, ompi)**.  The script Make.csh should be edited to define ${ARCH} appropriately for the machine, several options are provided as examples.  In order for this to work, the file ./config/${ARCH}_${TYPE} must exist and must contain the machine-specific parts of Makefile (see README.config).
+of directly invoking the make command. **It keys on the source code directory name which should end with \_${TYPE}, where ${TYPE} is the parallelization type (one, omp,mpi, ompi)**.  The script Make.csh should be edited to define ${ARCH} appropriately for the machine, several options are provided as examples.  In order for this to work, the file ./config/${ARCH}_${TYPE} must exist and must contain the machine-specific parts of Makefile (see the [Compilations (config)](https://github.com/HYCOM/HYCOM-src/wiki/Compilation-(config)) wiki page).
 
 In addition the Make.csh script selects some CPP flags for compilations:   
 
