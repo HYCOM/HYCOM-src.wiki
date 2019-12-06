@@ -1,9 +1,9 @@
 # Welcome to the HYCOM-src wiki!
 
-The Hybrid Coordinate Ocean Model (HYCOM) source code is now available through the GitHub platform. To have access to the latest version (currently 2.3.00):   
-`git clone --recursive https://github.com/HYCOM/HYCOM-src.git src_2.3.00_mpi`   
+The Hybrid Coordinate Ocean Model (HYCOM) source code is now available through the GitHub platform. To have access to the latest version (currently 2.3.01):   
+`git clone --recursive https://github.com/HYCOM/HYCOM-src.git src_2.3.01_mpi`   
 
-See the [What's New in 2.3.00](https://github.com/HYCOM/HYCOM-src/wiki/What's-New-in-2.3.00) wiki page for the most significant changes to the code since 2.2.98.  
+See the [What's new in 2.3.01](https://github.com/HYCOM/HYCOM-src/wiki/What's-new-in-2.3.01) wiki page for the most significant changes to the code since 2.3.00.  
 
 ***
 ## Naming Convention
@@ -21,16 +21,16 @@ see the [Defining Domain Dimensions](https://github.com/HYCOM/HYCOM-src/wiki/Def
 There is still a compile time distinction between global tripole grids (with a special
 halo exchange on the "north" domain edge), and the equation of state is chosen at
 compile time to improve performance.  If you only have one domain and one equation
-of state you can call your directory anything you like (e.g. src_2.3.00_mpi).  If
+of state you can call your directory anything you like (e.g. src_2.3.01_mpi).  If
 you have multiple domains, one approach is to compile in the generic RELO and/or
 RELO_GLB "region" directory and then softlink from the actual region directories:
 
-    hycom/RELO/src_2.3.00-7tsig0_mpi
-    hycom/RELO/src_2.3.00-17tsig2_mpi
-    hycom/GOMb0.08/src_2.3.00-17tsig2_mpi -> ../RELO/src_2.3.00-17tsig2_mpi
+    hycom/RELO/src_2.3.01-7tsig0_mpi
+    hycom/RELO/src_2.3.01-17tsig2_mpi
+    hycom/GOMb0.08/src_2.3.01-17tsig2_mpi -> ../RELO/src_2.3.01-17tsig2_mpi
 
-    hycom/RELO_GLB/src_2.3.00-17tsig2_mpi
-    hycom/GLBt0.72/src_2.3.00-17tsig2_mpi -> ../RELO_GLB/src_2.3.00-17tsig2_mpi
+    hycom/RELO_GLB/src_2.3.01-17tsig2_mpi
+    hycom/GLBt0.72/src_2.3.01-17tsig2_mpi -> ../RELO_GLB/src_2.3.01-17tsig2_mpi
 
 The actual region source code directores can skip the "-XtsigY" part of the name if
 this never changes for that domain.
