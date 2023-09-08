@@ -29,7 +29,7 @@ The figure is a three year mean of potential temperature from the surface to 100
 ![HYCOM_Section](https://github.com/HYCOM/HYCOM-docs/blob/master/Images/Wiki_src/HYCOM_overview.gif)
 
 ***
-## Naming Convention
+# Naming Convention
 
 HYCOM can be hardwired at compile time for a particular region, but it is now
 more usual to configure it to allocate memory at run time, i.e. as a _**relo**_ executable.
